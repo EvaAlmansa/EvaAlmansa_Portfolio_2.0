@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block hero %}
+<div class="tc-l pv4 pv6-l ph3 ph4-ns">
+  <h1 class="f2 f-subheadline-l fw2 white-90 mb0 lh-title">{{ page.title }}</h1>
+</div>
+{% endblock %}
+{% block main %}
+<article class="cf pa3 pa4-m pa4-l">
+  <div class="measure-wide-l center f4 lh-copy nested-copy-line-height nested-links mid-gray">
+    <p>Articles tagged “{{ page.title }}”</p>
+  </div>
+</article>
+<div class="mw8 center">
+  <section class="flex-ns flex-wrap justify-around mt5">
+    {% set width = '' %}{% for p in page.posts %}{% include '_tile.html' %}{% endfor %}
+  </section>
+</div>
+{% endblock %}

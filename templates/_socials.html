@@ -1,0 +1,7 @@
+<div class="ananke-socials">
+{% for s in site.socials %}
+  <a href="{{ s.url }}" target="_blank" rel="noopener" class="{{ s.id }} ananke-social-link link-transition stackoverflow link dib z-999 pt3 pt0-l mr1" title="{{ s.name }} link" aria-label="follow on {{ s.name }}—Opens in a new window">
+    <span class="icon">{{ icons[s.id] }}</span>
+    <span class="new-window">{{ icons['new-window'] }}</span></a>
+{% endfor %}
+</div>

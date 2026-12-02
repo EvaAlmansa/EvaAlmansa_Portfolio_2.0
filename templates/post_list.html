@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block hero %}
+<div class="tc-l pv4 pv6-l ph3 ph4-ns">
+  <h1 class="f2 f-subheadline-l fw2 white-90 mb0 lh-title">{{ page.title }}</h1>
+</div>
+{% endblock %}
+{% block main %}
+<article class="pa3 pa4-ns nested-copy-line-height">
+  <section class="cf ph3 ph5-l pv3 pv4-l f4 tc-l center measure-wide lh-copy mid-gray">{{ page.body|safe }}</section>
+  <aside class="flex-ns flex-wrap justify-around mt5">
+    {% set width = 'w-30-l' %}{% for p in all_posts %}{% include '_tile.html' %}{% endfor %}
+  </aside>
+</article>
+{% endblock %}

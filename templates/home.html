@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block hero %}
+<div class="tc-l pv4 pv6-l ph3 ph4-ns">
+  <h1 class="f2 f-subheadline-l fw2 white-90 mb0 lh-title">{{ page.title }}</h1>
+  <h2 class="fw1 f5 f3-l white-80 measure-wide-l center mt3">{{ page.subtitle }}</h2>
+</div>
+{% endblock %}
+{% block main %}
+<article class="cf ph3 ph5-l pv3 pv4-l f4 tc-l center measure-wide lh-copy mid-gray">{{ page.body|safe }}</article>
+<div class="pa3 pa4-ns w-100 w-70-ns center">
+  <h1 class="flex-none">Recent Articles</h1>
+  <section class="w-100 mw8">
+    {% for p in page.recent %}<div class="relative w-100 mb4">{% include '_card.html' %}</div>{% endfor %}
+  </section>
+</div>
+{% endblock %}

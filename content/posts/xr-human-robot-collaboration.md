@@ -27,9 +27,7 @@ Book chapter by **Eva Almansa**, Xiao Lin, Iñigo Mendizabal-Arrieta and Sara Ga
 
 ## Related demo: human-robot co-carrying
 
-Human-robot adaptive collaboration, one of the Smart Warehouse scenarios of the EU project [dAIEdge](https://daiedge.eu/) (Horizon Europe, grant agreement No. 101120726), at the Vicomtech robotics laboratory: a worker commands an Autonomous Mobile Robot (AMR) with gestures, and the robot and a person carry an object together, with the robot adapting to the person and the environment.
-
-The video shows the result after training a model in simulation. This result goes beyond what the chapter reports.
+Human-robot co-carrying: a person and an Autonomous Mobile Robot (AMR) carry an object together. It builds on the virtual environment for synthetic co-carrying data presented in our [2026 book chapter](https://doi.org/10.1007/978-3-032-04160-9_30). The video shows the result after training a model in simulation. This result goes beyond what the chapter reports.
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
 <iframe src="https://www.youtube.com/embed/o0fIwGEIMUM" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="Human-Robot Co-Carrying with an Autonomous Mobile Robot (AMR) | Lab Demo"></iframe>

@@ -7,11 +7,13 @@ Three connected lines: from understanding indoor spaces in 3D, to working with r
 
 ## Teaching robots
 
-**Robots and people working side by side.** I coordinate CASMA, a project funded by Vicomtech on industrial automation with collaborative robotics and AI, and lead its work on robot teaching from video demonstrations.
+**Robots and people working side by side.** I coordinate **CASMA: Humanoid and Cobot for Assembly and Sustainable Remanufacturing**, a project done at Vicomtech and funded by it, and lead its work on robot teaching from video demonstrations.
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
 <iframe src="https://www.youtube.com/embed/qDGwt5Zvtdo" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="Proyecto CASMA | Vicomtech"></iframe>
 </div>
+
+**Paper (accepted, to appear):** Almansa, E., Oregui, X., Lin, X.: *A Scalable Human-Centric Framework for Sustainable Remanufacturing: Sim-to-Real Learning from Single-Video Demonstrations.*
 
 [More about CASMA](/post/casma/)
 
@@ -33,7 +35,7 @@ An operator wearing a mixed-reality headset sends goals to a mobile robot with h
 
 ### 2. Carry together with a robot
 
-A lab demo of human-robot co-carrying with an Autonomous Mobile Robot (AMR).
+Human-robot adaptive collaboration, one of the Smart Warehouse scenarios of the EU project [dAIEdge](https://daiedge.eu/) (Horizon Europe, grant agreement No. 101120726), at the Vicomtech robotics laboratory: a worker commands an Autonomous Mobile Robot (AMR) with gestures, and the robot and a person carry an object together, with the robot adapting to the person and the environment. The video shows the result after training a model in simulation.
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
 <iframe src="https://www.youtube.com/embed/o0fIwGEIMUM" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="Human-Robot Co-Carrying with an Autonomous Mobile Robot (AMR) | Lab Demo"></iframe>

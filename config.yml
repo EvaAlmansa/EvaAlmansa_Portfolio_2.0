@@ -1,22 +1,19 @@
 # Site-wide settings. Edit and reload the preview.
-title: Resume in English          # shown in the menu bar and footer
-description: Researcher in Robotics, Extended Reality & Computer Vision.
+title: Eva Almansa                # shown in the menu bar and footer
+description: Robotics Researcher · Embodied AI · XR Human-Robot Interaction · 3D Perception
 site_url: https://evaalmansa.github.io   # scheme + host only; the repo sub-path is added at build time
 author: Eva Almansa
-recent_posts: 4                    # articles shown on the home page
 
 # true  = ask search engines NOT to index the site (this is how the old site behaved)
 # false = let Google etc. index it
-noindex: true
+noindex: false
 
 menu:                              # order = order in the top bar
-  - {name: About,       url: /about/}
-  - {name: Articles,    url: /post/}
-  - {name: Projects,    url: /projects/}
-  - {name: Conferences, url: /conferences/}
-  - {name: Multimedia,  url: /multimedia/}
-  - {name: Contact,     url: /contact/}
-  - {name: Network,     url: /partners/}
+  - {name: About,        url: /about/}
+  - {name: Research,     url: /research/}
+  - {name: Publications, url: /publications/}
+  - {name: Projects,     url: /projects/}
+  - {name: Contact,      url: /contact/}
 
 socials:                           # icons live in templates/icons/<id>.svg
   - {id: github,   name: GitHub,   url: "https://github.com/EvaAlmansa"}

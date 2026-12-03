@@ -16,3 +16,18 @@ cover: "/images/beginning_selvaggioblue.jpg"
 <textarea aria-labelledby="message" class="w-100 f5 pv3 ph3 bg-light-gray bn h4" id="message" name="message"></textarea>
 <input class="db w-100 mv2 white pa3 bn hover-shadow hover-bg-black bg-animate bg-black" type="submit" value="Send"/>
 </form>
+
+<hr/>
+
+## Network
+
+I reserve this space for all those people whom I would like to promote, whom I admire for their magnificent vocation.
+
+---
+
+- Marta Almansa   
+  (Excellent) Digital Artist   
+  Speaks: Spanish / English / German   
+  Portfolio & Contact: <https://drawingprozac.carrd.co/>
+
+![](/images/marta_illustrations.png)

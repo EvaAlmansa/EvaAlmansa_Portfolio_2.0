@@ -1,10 +1,25 @@
 ---
 title: "Eva Almansa"
-subtitle: "Researcher in Robotics, Extended Reality & Computer Vision."
+subtitle: "Robotics Researcher · Embodied AI · XR Human-Robot Interaction · 3D Perception"
 cover: "/images/montain&me2.jpg"
+research:
+  - title: "Teaching robots"
+    summary: "Robots and people working side by side: robot teaching from video demonstrations."
+    thumbnail: "https://i.ytimg.com/vi/qDGwt5Zvtdo/hqdefault.jpg"
+    url: "/research/#teaching-robots"
+  - title: "Working with robots through XR"
+    summary: "Guide a mobile robot with your hands, and carry together with it."
+    thumbnail: "https://i.ytimg.com/vi/o0fIwGEIMUM/hqdefault.jpg"
+    url: "/research/#working-with-robots-through-xr"
+  - title: "Understanding indoor spaces in 3D"
+    summary: "From one 360° photo to depth and room shape: the perception side of robotics."
+    thumbnail: "/images/deep3dlayout.png"
+    url: "/research/#understanding-indoor-spaces-in-3d"
 ---
 
-I am a Researcher at [Vicomtech](https://www.vicomtech.org/en/vicomtech/team/1359) (Donostia / San Sebastián, Spain), where my work now focuses on robotics and Extended Reality (XR) interfaces for human-robot collaboration. I hold a PhD from the University of Cagliari, Italy (2024), carried out as a Marie Skłodowska-Curie fellow at CRS4 within the EVOCATION network, on 3D reconstruction of indoor environments.
+<img src="/images/eva_almansa_2026.jpg" alt="Eva Almansa" width="240" class="br-100" style="aspect-ratio: 1; object-fit: cover; object-position: top;">
+
+I'm a researcher at [Vicomtech](https://www.vicomtech.org/en/vicomtech/team/1359) working on robots for industrial manufacturing: sim-to-real learning with NVIDIA Isaac Sim, and XR interfaces for human-robot collaboration. My PhD on 3D reconstruction of indoor environments (Marie Skłodowska-Curie fellow, University of Cagliari, 2024) gives me the perception side of the problem.
 
 **dAIEdge: Gesture-Based XR Interfaces for Remote Human–Robot Interaction**
 

@@ -1,4 +1,5 @@
 ---
+takeaway: "From one 360° photo, reconstruct the 3D shape of a room."
 title: "[TOG 2021] Deep3DLayout: 3D reconstruction of an indoor layout from a spherical panoramic image"
 date: "2021-12-10"
 cover: "/images/deep3dlayout.png"
@@ -31,6 +32,12 @@ However, due to the focus of prior works, these benchmarks mostly consist of Man
 Since our method is more general, we extend the testing set with the publicly available *AtlantaLayout* dataset, which also contains rooms with curved walls or meeting at non-right angles. In addition, we prepared a specific dataset, called *Pano3DLayout*, containing 106 more complex environments, not included in previous benchmarks, such as, for example, scenes with sloped or stepped ceilings, domes, and interconnections of different rooms.
 
 > Pano3DLayout: <https://github.com/EvaAlmansa/Pano3DLayout/tree/master>
+
+## Poster
+
+Almansa et al. **Indoor 3D Reconstruction from Omnidirectional Input**, ICVSS 2022 ([Poster](https://drive.google.com/file/d/1OjMn5MV9WcpvRoZSjImn3ACk3xBRmH_P/view?usp=drive_link)).
+
+![ICVSS 2022 poster](/images/ICVSS_2022_Poster_AlmansaEva.png)
 
 ## Bibtex references
 

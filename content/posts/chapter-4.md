@@ -1,4 +1,5 @@
 ---
+takeaway: "From a 360° photo and sparse depth to a complete depth map, in real time."
 title: "[CVM 2023] Deep Panoramic Depth Prediction and Completion for Indoor Scenes"
 date: "2023-05-06"
 cover: "/images/sparse2dense_reduced.png"

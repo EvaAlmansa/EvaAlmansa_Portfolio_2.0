@@ -1,6 +1,7 @@
 ---
+takeaway: "Robots and people working side by side, with robot teaching from video demonstrations."
 title: "CASMA: automating industrial processes with collaborative robotics and AI"
-date: "2026-11-12"
+date: "2026-10-08"
 cover: "/images/cala_gonone.jpg"
 thumbnail: "https://i.ytimg.com/vi/qDGwt5Zvtdo/hqdefault.jpg"
 tags: [Robotics, Human-Robot Collaboration, Industry]

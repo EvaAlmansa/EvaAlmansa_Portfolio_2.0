@@ -3,7 +3,7 @@ title: "About"
 cover: "/images/cala_gonone.jpg"
 ---
 
-![](/images/eva_almansa.png)
+![Eva Almansa](/images/eva_almansa_2026.jpg)
 
 #### Eva Almansa
 
@@ -154,3 +154,37 @@ Almansa et al. Generador de Planificaciones Conjuntas para Cuadrante de Rotació
 
 ---
 
+---
+
+# Conferences, schools and volunteering
+
+### SIGGRAPH 2023
+
+**Student Volunteer & Attendance in-person (Los Angeles, USA)**
+
+- As Student Volunteer at SIGGRAPH 2023:
+  ![](/images/siggraph23_in_person.jpg)
+  ![](/images/sv_siggraph23.jpeg)
+
+### SIGGRAPH 2022
+
+**Student Volunteer & Attendance (virtually)**
+
+- As Student Volunteer at SIGGRAPH 2022:
+  ![](/images/SV.png)
+
+---
+
+### ICVSS 2022
+
+**Student**
+
+- As student at International Computer Vision Summer School 2022 ([ICVSS 2022](https://iplab.dmi.unict.it/icvss2022/)) in Catania, Italy.
+
+Poster presented: see [SliceNet](/post/chapter-1/) and [Deep3DLayout](/post/chapter-2/).
+
+**Successfully completed the examination session**
+
+- For more information, see my [Test Certificate](https://drive.google.com/file/d/1qpmXo5wcjIWwljjVmgGokeRTrRclgBuE/view):   
+  “The examination paper was related to the courses (30 hours) delivered by the following world-renowned experts in the field, from both academia and industry. […]   
+  The courses have covered both theoretical and practical aspects of real Computer Vision problems as well as examples of their successful commercialization. "

@@ -4,8 +4,8 @@ Plain Markdown pages + a 150-line Python builder. No Hugo, no Node.
 
 ```
 content/            ← YOU EDIT THIS (Markdown)
-  _index.md           home page text
-  about.md projects.md conferences.md multimedia.md contact.md partners.md
+  _index.md           home page text and research cards
+  about.md research.md publications.md projects.md contact.md
   posts/              one file per article
 static/images/      ← put pictures here
 config.yml          ← site title, menu, social links, noindex switch
@@ -34,7 +34,7 @@ Open the `.md` file, change the text, reload the preview. Top block between `---
 2. Change `title`, `date` (YYYY-MM-DD), `cover`, `thumbnail`, `tags`, `subtitle`, and the text.
 3. Put images in `static/images/`.
 
-Home page, the Articles list, tag pages, sitemap and RSS update by themselves. The article's address
+The Articles list, tag pages, sitemap and RSS update by themselves. The article's address
 will be `/post/my-new-article/`.
 
 ### Add/remove a menu entry or social link

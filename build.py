@@ -48,7 +48,7 @@ def load_site():
         fm, body = read_md(f)
         fm.setdefault('tags', [])
         posts.append(dict(fm, slug=f.stem, url=f'/post/{f.stem}/', body=body,
-                          summary=summary(body), date=datetime.date.fromisoformat(str(fm['date']))))
+                          summary=fm.get('takeaway') or summary(body), date=datetime.date.fromisoformat(str(fm['date']))))
     posts.sort(key=lambda p: p['date'], reverse=True)
     pages = []
     for f in sorted((ROOT / 'content').glob('*.md')):
@@ -95,7 +95,7 @@ def build(base_path=''):
         out = env.get_template(template).render(page=dict(page, url=_url), **ctx)
         target.write_text(prefix_urls(out, base_path), encoding='utf8')
 
-    write('/', 'home.html', **home, recent=posts[: cfg.get('recent_posts', 4)])
+    write('/', 'home.html', **home)
     for p in pages:
         write(p['url'], 'page.html', **p)
     write('/post/', 'post_list.html', **post_list)

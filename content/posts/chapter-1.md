@@ -1,4 +1,5 @@
 ---
+takeaway: "From one 360° photo of a room, estimate how far away everything is."
 title: "[CVPR 2021] SliceNet: Deep Dense Depth Estimation From a Single Indoor Panorama Using a Slice-Based Representation"
 date: "2021-11-02"
 cover: "/images/slicenet.png"
@@ -24,6 +25,12 @@ The method has been presented at CVPR 2021.
 > DOI: [10.1109/CVPR46437.2021.01137](https://doi.org/10.1109/CVPR46437.2021.01137)
 
 > [CRS4 open access](https://publications.crs4.it/pubdocs/2021/PASG21/)
+
+## Poster
+
+Almansa et al. **Indoor 3D Reconstruction from Omnidirectional Input**, ICVSS 2022 ([Poster](https://drive.google.com/file/d/1OjMn5MV9WcpvRoZSjImn3ACk3xBRmH_P/view?usp=drive_link)).
+
+![ICVSS 2022 poster](/images/ICVSS_2022_Poster_AlmansaEva.png)
 
 ## Bibtex references
 

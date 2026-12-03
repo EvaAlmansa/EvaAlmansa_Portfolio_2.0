@@ -1,4 +1,5 @@
 ---
+takeaway: "Digitally empty a furnished room seen in a 360° photo."
 title: "[IEEE TVCG 2022] Instant Automatic Emptying of Panoramic Indoor Scenes"
 date: "2022-11-06"
 cover: "/images/emptying.png"

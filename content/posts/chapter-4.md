@@ -18,13 +18,11 @@ We introduce a novel end-to-end deep learning solution for rapidly estimating a 
 Within EVOCATION, we have developed an end-to-end deep learning solution to jointly perform real-time dense depth prediction and completion from single-shot indoor 360º captures. This method, the first to work directly on equirectangular images of indoor environments, combines and extends state-of-the-art end-to-end deep learning solutions, introducing several specific novelties. Our input is a single equirectangular image registered with a sparse depth map, as provided by a variety of common capture setups.
 In this case, ESR03 (Eva Almansa) has significantly contributed to the conceptualization, methodology, software, and validation of this approach, under the supervision of Giovanni Pintore and Enrico Gobbetti at CRS4.
 
-The work has been published in Computational Visual Media, 2023. To appear.
+The work has been published in Computational Visual Media 10(5), 903–922, 2024.
 
-Giovanni Pintore\*, Eva Almansa\*, Armando Sanchez, Giorgio Vassena, and Enrico Gobbetti. Deep Panoramic Depth Prediction and Completion for Indoor Scenes. Computational Visual Media, 2023. To appear.
+Giovanni Pintore\*, Eva Almansa\*, Armando Sanchez, Giorgio Vassena, and Enrico Gobbetti. Deep Panoramic Depth Prediction and Completion for Indoor Scenes. Computational Visual Media 10(5), 903–922, 2024.
 
 > DOI: [10.1007/s41095-023-0358-0](https://doi.org/10.1007/s41095-023-0358-0)
-
-> [CRS4 open access](https://www.crs4.it/vic/cgi-bin/bib-page.cgi?id=%27Pintore:2023:DPD%27)
 
 ## Authors’ contributions
 
@@ -43,9 +41,10 @@ Giovanni Pintore and Eva Almansa are joint first authors with equal contribution
     author = {Giovanni Pintore and Eva Almansa and Armando Sanchez and Giorgio Vassena and Enrico Gobbetti},
     title = {Deep Panoramic Depth Prediction and Completion for Indoor Scenes},
     journal = {Computational Visual Media},
-    year = {2023},
+    year = {2024},
+    volume = {10},
+    number = {5},
+    pages = {903--922},
     doi = {10.1007/s41095-023-0358-0},
-    note = {To appear},
-    url = {http://vic.crs4.it/vic/cgi-bin/bib-page.cgi?id='Pintore:2023:DPD'},
 }
 ```

@@ -1,7 +1,13 @@
 ---
 title: "Eva Almansa"
-subtitle: "Researcher focused on Computer Vision & Computer Graphics."
+subtitle: "Researcher in Robotics, Extended Reality & Computer Vision."
 cover: "/images/montain&me2.jpg"
 ---
 
-I am a Marie Skłodowska-Curie Early Stage Researcher (ESR03) in the Visual Computing (ViC) group at the Center for Advanced Studies, Research, and Development in Sardinia (CRS4). I am awarded a fellowship (2020-2023) from the EVOCATION innovative training network under H2020. I hold a Bachelor Degree in Computer Science and Artificial Intelligence (2015) and a Master Degree of Data Science (2017) from the University of Granada, Spain.
+I am a Researcher at [Vicomtech](https://www.vicomtech.org/en/vicomtech/team/1359) (Donostia / San Sebastián, Spain), where my work now focuses on robotics and Extended Reality (XR) interfaces for human-robot collaboration. I hold a PhD from the University of Cagliari, Italy (2024), carried out as a Marie Skłodowska-Curie fellow at CRS4 within the EVOCATION network, on 3D reconstruction of indoor environments.
+
+**dAIEdge: Gesture-Based XR Interfaces for Remote Human–Robot Interaction**
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+<iframe src="https://www.youtube.com/embed/DXQIelGZDP8" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="dAIEdge: Gesture-Based XR Interfaces for Remote Human–Robot Interaction"></iframe>
+</div>

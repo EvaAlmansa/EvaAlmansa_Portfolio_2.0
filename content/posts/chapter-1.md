@@ -29,10 +29,10 @@ The method has been presented at CVPR 2021.
 
 ```
 @InProceedings{PASG21,
-  author       = {Pintore, G. and Agus, M. and Schneider, J. and Gobbetti, E.},
+  author       = {Pintore, G. and Agus, M. and Almansa, E. and Schneider, J. and Gobbetti, E.},
   title        = {SliceNet: deep dense depth estimation from a single indoor panorama using a slice-based representation},
   booktitle    = {Proc. IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
-  pages        = {11536--11545},
+  pages        = {11531--11540},
   year         = {2021},
   note         = {Selected as oral presentation.},
   keywords     = {depth map estimation, neural network, indoor 3D layout},

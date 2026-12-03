@@ -17,7 +17,7 @@ Recovering the 3D shape of the bounding permanent surfaces of a room from a sing
 
 Within EVOCATION, we have introduced a novel technique, dubbed Deep3DLayout, that exploits a graph convolutional network (GCN) to directly infer a watertight 3D mesh representation of the room shape from a gravity-aligned panoramic image. ESR03 (Eva Almansa) has contributed to the conceptualization, methodology, software, and validation of this approach, under the supervision of Giovanni Pintore and Enrico Gobbetti at CRS4.
 
-The work has been presented at SIGGGRAPH Asia 2021 and published in ACM Transactions on Graphics.
+The work has been presented at SIGGRAPH Asia 2021 and published in ACM Transactions on Graphics.
 
 > DOI: <https://doi.org/10.1145/3478513.3480480>
 
@@ -44,7 +44,7 @@ Since our method is more general, we extend the testing set with the publicly av
   pages        = {250:1--250:12},
   month        = {december},
   year         = {2021},
-  note         = {Proc. SIGGRAPH Asia 2021. To appear},
+  note         = {Proc. SIGGRAPH Asia 2021},
   keywords     = {Indoor 3D Reconstruction, Spherical Panoramic Image},
   doi          = {10.1145/3478513.3480480},
   url          = {https://publications.crs4.it/pubdocs/2021/PAAG21},

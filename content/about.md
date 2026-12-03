@@ -7,30 +7,41 @@ cover: "/images/cala_gonone.jpg"
 
 #### Eva Almansa
 
-I am a Marie Skłodowska-Curie Early Stage Researcher (ESR03) in the Visual Computing (ViC) group at the Center for Advanced Studies, Research, and Development in Sardinia (CRS4). I am awarded a fellowship (2020-2023) from the EVOCATION innovative training network under H2020. I hold a Bachelor Degree in Computer Science and Artificial Intelligence (2015) and a Master Degree of Data Science (2017) from the University of Granada, Spain.
+I am a Researcher at [Vicomtech](https://www.vicomtech.org/en/vicomtech/team/1359), in the Industry and Advanced Manufacturing department (Donostia / San Sebastián, Spain), since February 2024. My work now focuses on robotics and Extended Reality interfaces for human-robot collaboration. I hold a PhD from the University of Cagliari, Italy (2024), a Master Degree of Data Science (2017) and a Bachelor Degree in Computer Science and Artificial Intelligence (2015), both from the University of Granada, Spain.
 
+**[Download my CV (PDF)](/docs/Eva_Almansa_CV.pdf)**
+
+**Profiles**
+
+- [Vicomtech](https://www.vicomtech.org/en/vicomtech/team/1359)
+- [ORCID](https://orcid.org/0000-0002-7288-0989)
+- [Google Scholar](https://scholar.google.es/citations?hl=es&user=EdX3pY0AAAAJ)
+- [ResearchGate](https://www.researchgate.net/profile/Eva_Almansa)
 - [Eva Almansa | Semantic Scholar](https://www.semanticscholar.org/author/Eva-Almansa/16308166)
 - [My work’s summary](http://vic.crs4.it/vic/cgi-bin/people-page.cgi?name=%27eva.almansa%27) at CRS4 Visual Computing
+- [EVOCATION team](https://evocation.eu/team/)
+- [Medium](https://eva-m-almansa.medium.com/)
+- [GitHub](https://github.com/EvaAlmansa)
 - Erasmus stay (2013-2014): I studied for one year at Technische Universität Braunschweig, Germany.
 
 ---
 
 # Languages
 
-- Spanish (mother tonghe)
+- Spanish (mother tongue)
 - English (C1 certified)
 - Italian (B1)
 
 ---
 
-# PhD Status
+# PhD
 
-### 2020 - Currently
+### 2020 - 2024
 
-**PhD Candidate of Computer Vision and Mathematical** at University of Cagliari, Italy.
+**PhD in Computer Science and Mathematics**, University of Cagliari, Italy (completed February 2024). [Published thesis](https://iris.unica.it/handle/11584/391983)
 
-- My PhD topic: **Indoor 3D Reconstruction from Omnidirectional input**
-- As an **Early Stage Researcher (ESR) and a Marie Curie Fellow (2020-2023)** from the **EVOCATION innovative training network**.
+- PhD topic: **Indoor 3D Reconstruction from Omnidirectional input**
+- Carried out as an **Early Stage Researcher (ESR) and a Marie Curie Fellow (2020-2023)** from the **EVOCATION innovative training network**.
 - Techniques: **Deep Learning** applied from a **single panoramic image** to **depth map estimation**, **3D mesh model of the boundary surfaces of the architectural layout estimation, RGB-D empty room estimation, and sparse to dense depth estimation**.
 - Supervisors: Dr. Enrico Gobbetti and Senior Giovanni Pintore, both at CRS4
 
@@ -38,31 +49,41 @@ I am a Marie Skłodowska-Curie Early Stage Researcher (ESR03) in the Visual Comp
 
 # Work experience
 
-### 2020 - Currently (until end of November 2023)
+### February 2024 - Present
+
+**Researcher** at [Vicomtech](https://www.vicomtech.org/), Industry and Advanced Manufacturing department (Donostia / San Sebastián, Spain).
+
+**Article**
+
+Almansa, E., Lin, X., Mendizabal-Arrieta, I., and García, S.: **Toward Scalable XR Interfaces for Human-Robot Collaboration with AMRs: Localization and Co-carrying via Synthetic Data.** Distributed Computing and Artificial Intelligence, 22nd International Conference, Lecture Notes in Networks and Systems, 2026, pp. 337–347. DOI: <https://doi.org/10.1007/978-3-032-04160-9_30>
+
+---
+
+### December 2020 - November 2023
 
 **Early Stage Researcher & Marie Skłodowska-Curie Fellow in Computer Vision and Graphics**
 
-- I am working as an Early Stage Researcher (ESR) and a Marie Skłodowska-Curie Fellow (2020-2023)
+- I worked as an Early Stage Researcher (ESR) and a Marie Skłodowska-Curie Fellow (2020-2023)
 - in the [EVOCATION](https://evocation.eu/) project, the Advanced Visual and Geometric Computing for 3D Capture, Display, and Fabrication.
-- I am hosted by Center for Advanced Studies, Research and Development in Sardinia ([CRS4](https://www.crs4.it/)), a beneficiary of this project,
-- and doing my PhD work at the [University of Cagliari](https://www.unica.it/unica/en/homepage.page) (UniCa), associate partner of the project.
-- My research supervisor within EVOCATION and at CRS4 are Dr. Enrico Gobbetti, director of Visual and Data-intensive Computing at CRS4, and Giovanni Pintore, senior research engineer in the same group, while my academic supervisor is Prof. Riccardo Scateni, professor of Computer Science at UniCa.
+- I was hosted by Center for Advanced Studies, Research and Development in Sardinia ([CRS4](https://www.crs4.it/)), a beneficiary of this project,
+- and did my PhD work at the [University of Cagliari](https://www.unica.it/unica/en/homepage.page) (UniCa), associate partner of the project.
+- My research supervisors within EVOCATION and at CRS4 were Dr. Enrico Gobbetti, director of Visual and Data-intensive Computing at CRS4, and Giovanni Pintore, senior research engineer in the same group, while my academic supervisor was Prof. Riccardo Scateni, professor of Computer Science at UniCa.
 
 **Articles**
 
 (\*) First authors with equal contributions.
 
-Pintore, G.\*, Almansa, E.\*, Sanchez, A., Vassena, G., and Gobbetti, E.: **Deep Panoramic Depth Prediction and Completion for Indoor** Scenes. Computational Visual Media, 2023. To appear. DOI: <https://doi.org/10.1007/s41095-023-0358-0>
+Pintore, G.\*, Almansa, E.\*, Sanchez, A., Vassena, G., and Gobbetti, E.: **Deep Panoramic Depth Prediction and Completion for Indoor Scenes.** Computational Visual Media 10(5), 903–922 (2024). DOI: <https://doi.org/10.1007/s41095-023-0358-0>
 
 Pintore, G., Agus, M., Almansa, E., Gobbetti, E.: **Instant Automatic Emptying of Panoramic Indoor Scenes.** IEEE Transactions on Visualization and Computer Graphics, November 2022. Proc. ISMAR. [Journal Article] DOI: <https://doi.org/10.1109/TVCG.2022.3202999>
 
 Pintore, G., Almansa, E., Agus, M., Gobbetti, E.: **Deep3DLayout: 3D reconstruction of an indoor layout from a spherical panoramic image.** ACM TOG 40(6), 250:1–250:12 (2021). [Journal Article] DOI: <https://doi.org/10.1145/3478513.3480480>
 
-Pintore G., Almansa E., Agus M., Schneider J., Gobbetti, E.: **SliceNet: deep dense depth estimation from a single indoor panorama using a slice-based representation.** In Proc. IEEE CVPR 2021. DOI: <https://doi.org/10.1109/CVPR46437.2021.01137>
+Pintore, G., Agus, M., Almansa, E., Schneider, J., Gobbetti, E.: **SliceNet: deep dense depth estimation from a single indoor panorama using a slice-based representation.** In Proc. IEEE CVPR 2021. DOI: <https://doi.org/10.1109/CVPR46437.2021.01137>
 
 **Project**
 
-- [EVOCATION](https://evocation.eu/): My topic is about **Scalable Reconstruction and Exploration of Complex Indoor Environments**.
+- [EVOCATION](https://evocation.eu/): My topic was **Scalable Reconstruction and Exploration of Complex Indoor Environments**.
 
 **Summer/Winter Schools & Workshops**
 
@@ -86,7 +107,7 @@ Pintore G., Almansa E., Agus M., Schneider J., Gobbetti, E.: **SliceNet: deep de
 
 **Project**
 
-- [Adaion](https://www.adaion.energy/): The part that I developed was focused on the first phase of product simulation, applying IA techniques to get the maximum value for available data, helping grid operators in analysis and decision making.
+- [Adaion](https://www.adaion.energy/): The part that I developed was focused on the first phase of product simulation, applying AI techniques to get the maximum value for available data, helping grid operators in analysis and decision making.
 
 ---
 

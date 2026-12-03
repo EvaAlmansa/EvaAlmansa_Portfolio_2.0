@@ -1,6 +1,6 @@
 # Site-wide settings. Edit and reload the preview.
 title: Resume in English          # shown in the menu bar and footer
-description: Researcher focused on Computer Vision & Computer Graphics.
+description: Researcher in Robotics, Extended Reality & Computer Vision.
 site_url: https://evaalmansa.github.io   # scheme + host only; the repo sub-path is added at build time
 author: Eva Almansa
 recent_posts: 4                    # articles shown on the home page

@@ -22,8 +22,6 @@ The work has been presented at ISMAR 2022 and is published in [IEEE Transactions
 
 > DOI: [10.1109/TVCG.2022.3202999](https://doi.org/10.1109/TVCG.2022.3202999)
 
-> [CRS4 open access](https://www.crs4.it/vic/cgi-bin/bib-page.cgi?id=%27Pintore:2022:IAE%27)
-
 ## Bibtex references
 
 ```
@@ -37,6 +35,5 @@ The work has been presented at ISMAR 2022 and is published in [IEEE Transactions
     month = {November},
     year = {2022},
     note = {Proc. ISMAR.},
-    url = {http://vic.crs4.it/vic/cgi-bin/bib-page.cgi?id='Pintore:2022:IAE'},
 }
 ```

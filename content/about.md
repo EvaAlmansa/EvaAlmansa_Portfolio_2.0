@@ -1,9 +1,10 @@
 ---
 title: "About"
 cover: "/images/about_landscape.jpg"
+cover_position: "center"
 ---
 
-![Eva Almansa](/images/eva_almansa_2026.jpg)
+<img src="/images/eva_almansa_about.jpg" alt="Eva Almansa" width="320">
 
 #### Eva Almansa
 

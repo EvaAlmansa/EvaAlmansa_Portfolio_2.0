@@ -17,7 +17,7 @@ research:
     url: "/research/#understanding-indoor-spaces-in-3d"
 ---
 
-<img src="/images/eva_almansa_2026.jpg" alt="Eva Almansa" width="240" class="br-100" style="aspect-ratio: 1; object-fit: cover; object-position: top;">
+<img src="/images/eva_almansa_about.jpg" alt="Eva Almansa" width="240" class="br-100" style="aspect-ratio: 1; object-fit: cover; object-position: 50% 30%;">
 
 I'm a researcher at [Vicomtech](https://www.vicomtech.org/en/vicomtech/team/1359) working on robots for industrial manufacturing: sim-to-real learning with NVIDIA Isaac Sim, and XR interfaces for human-robot collaboration. My PhD on 3D reconstruction of indoor environments (Marie Skłodowska-Curie fellow, University of Cagliari, 2024) gives me the perception side of the problem.
 

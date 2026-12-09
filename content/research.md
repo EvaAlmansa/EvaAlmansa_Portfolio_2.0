@@ -1,6 +1,6 @@
 ---
 title: "Research"
-cover: "/images/montain.jpg"
+cover: "/images/cala_gonone.jpg"
 ---
 
 Three connected lines: from understanding indoor spaces in 3D, to working with robots through Extended Reality, to teaching them new tasks.

@@ -2,7 +2,7 @@
 takeaway: "Robots and people working side by side, with robot teaching from video demonstrations."
 title: "CASMA: Humanoid and Cobot for Assembly and Sustainable Remanufacturing"
 date: "2026-10-08"
-cover: "/images/arbatax_team.jpg"
+cover: "/images/cala_gonone.jpg"
 thumbnail: "https://i.ytimg.com/vi/qDGwt5Zvtdo/hqdefault.jpg"
 tags: [Robotics, Human-Robot Collaboration, Industry]
 ---

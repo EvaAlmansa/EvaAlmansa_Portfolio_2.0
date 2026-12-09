@@ -1,6 +1,6 @@
 ---
 title: "About"
-cover: "/images/cala_gonone.jpg"
+cover: "/images/about_landscape.jpg"
 ---
 
 ![Eva Almansa](/images/eva_almansa_2026.jpg)

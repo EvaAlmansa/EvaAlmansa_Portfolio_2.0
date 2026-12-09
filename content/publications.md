@@ -1,6 +1,6 @@
 ---
 title: "Publications"
-cover: "/images/notebook.jpg"
+cover: "/images/pan_zuchero.jpg"
 ---
 
 (\*) First authors with equal contributions.

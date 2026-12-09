@@ -2,7 +2,7 @@
 takeaway: "Guide a mobile robot with hand gestures in Extended Reality."
 title: "Toward Scalable XR Interfaces for Human-Robot Collaboration with AMRs: Localization and Co-carrying via Synthetic Data"
 date: "2026-01-31"
-cover: "/images/xr_lab.png"
+cover: "/images/cala_gonone.jpg"
 thumbnail: "https://i.ytimg.com/vi/DXQIelGZDP8/hqdefault.jpg"
 tags: [Robotics, Extended Reality, Human-Robot Collaboration]
 ---

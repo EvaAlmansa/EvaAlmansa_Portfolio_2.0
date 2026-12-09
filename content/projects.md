@@ -1,6 +1,6 @@
 ---
 title: "Projects"
-cover: "/images/selvaggio_team.jpg"
+cover: "/images/cala_gonone.jpg"
 ---
 
 ## Current and recent, at Vicomtech

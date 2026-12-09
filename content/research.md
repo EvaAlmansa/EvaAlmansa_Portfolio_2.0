@@ -7,7 +7,7 @@ Three connected lines: from understanding indoor spaces in 3D, to working with r
 
 ## Teaching robots
 
-**Robots and people working side by side.** I coordinate **CASMA: Humanoid and Cobot for Assembly and Sustainable Remanufacturing**, a project done at Vicomtech and funded by it, and lead its work on robot teaching from video demonstrations.
+**Robots and people working side by side.** I coordinated **CASMA: Humanoid and Cobot for Assembly and Sustainable Remanufacturing**, a project done at Vicomtech and funded by it, and led its work on robot teaching from video demonstrations.
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
 <iframe src="https://www.youtube.com/embed/qDGwt5Zvtdo" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="Proyecto CASMA | Vicomtech"></iframe>

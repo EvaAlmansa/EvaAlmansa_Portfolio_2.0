@@ -17,21 +17,12 @@ A project of the [ARISE](https://arise-middleware.eu/) 2nd Open Call (human-robo
 
 ### CASMA: Humanoid and Cobot for Assembly and Sustainable Remanufacturing
 
-<div style="display:flex; gap:1.5rem; align-items:center; margin:.5rem 0 1rem;"><img src="/images/logos/vicomtech.svg" alt="vicomtech logo" style="height:56px; width:auto; margin:0;"><img src="/images/logos/rocca.svg" alt="rocca logo" style="height:56px; width:auto; margin:0;"></div>
+<div style="display:flex; gap:1.5rem; align-items:center; margin:.5rem 0 1rem;"><img src="/images/logos/casma.png" alt="CASMA logo" style="height:90px; width:auto; margin:0;"></div>
 
 **Period:** 2026   
 Internal Multi-Area project funded by Vicomtech, with support from [Proyecto ROCCA](https://proyecto-rocca.es/).   
 **My role:** coordinator, and lead of robot teaching from video demonstrations.   
 [More about CASMA](/post/casma/)
-
----
-
-### ITXURA
-
-**Period:** 2026   
-A collaboration between IDEKO, CEIT, Mondragon Unibertsitatea and Vicomtech, funded by the Basque Government's Elkartek programme. It aims to lay solid methodological and scientific foundations to model, characterise and simulate industrial vision systems and their components, reducing trial and error, costs and uncertainty.   
-**Status:** ongoing.   
-[Project update on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7450527471441092608/)
 
 ---
 

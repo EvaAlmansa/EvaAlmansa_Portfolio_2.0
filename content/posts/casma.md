@@ -7,7 +7,7 @@ thumbnail: "https://i.ytimg.com/vi/qDGwt5Zvtdo/hqdefault.jpg"
 tags: [Robotics, Human-Robot Collaboration, Industry]
 ---
 
-I coordinate **CASMA** (Humanoid and Cobot for Assembly and Sustainable Remanufacturing), a Multi-Area Internal Project funded by Vicomtech, where three departments share one cell with robots and people working side by side. Within the project, I lead **robot teaching from video demonstrations**.
+I coordinated **CASMA** (Humanoid and Cobot for Assembly and Sustainable Remanufacturing), a Multi-Area Internal Project funded by Vicomtech, where three departments shared one cell with robots and people working side by side. Within the project, I led **robot teaching from video demonstrations**.
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
 <iframe src="https://www.youtube.com/embed/qDGwt5Zvtdo" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="Proyecto CASMA | Vicomtech"></iframe>

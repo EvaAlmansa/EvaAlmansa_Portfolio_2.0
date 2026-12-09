@@ -1,6 +1,6 @@
 ---
 title: "Projects"
-cover: "/images/cala_gonone.jpg"
+cover: "/images/arbatax_team.jpg"
 ---
 
 ## Current and recent, at Vicomtech

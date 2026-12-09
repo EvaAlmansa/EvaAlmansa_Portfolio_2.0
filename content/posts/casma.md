@@ -21,7 +21,7 @@ Presented at the 4th European Symposium on Artificial Intelligence in Manufactur
 
 The research introduces the CASMA framework, which enables humanoid robots such as the Unitree G1 to learn complex industrial tasks from a single human demonstration video. Training in a digital twin simulation before real-world deployment can significantly reduce programming time and setup costs. This work was supported by AIM-NET (AI in Manufacturing Network).
 
-Thanks to Vicomtech and Proyecto ROCCA for funding and supporting this research, and to Ignacio Calleja (Natxo) for his guidance in international projects and European networks.
+Thanks to Vicomtech and [Proyecto ROCCA](https://proyecto-rocca.es/) for funding and supporting this research, and to Ignacio Calleja (Natxo) for his guidance in international projects and European networks.
 
 ## Work areas and leads
 

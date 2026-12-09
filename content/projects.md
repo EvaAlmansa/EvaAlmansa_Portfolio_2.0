@@ -7,7 +7,7 @@ cover: "/images/arbatax_team.jpg"
 
 ### CASMA: Humanoid and Cobot for Assembly and Sustainable Remanufacturing
 
-Internal Multi-Area project funded by Vicomtech, with support from Proyecto ROCCA. **My role:** coordinator, and lead of robot teaching from video demonstrations.
+Internal Multi-Area project funded by Vicomtech, with support from [Proyecto ROCCA](https://proyecto-rocca.es/). **My role:** coordinator, and lead of robot teaching from video demonstrations.
 
 [More about CASMA](/post/casma/)
 

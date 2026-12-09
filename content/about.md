@@ -10,7 +10,7 @@ cover_position: "center"
 
 I am a Researcher at [Vicomtech](https://www.vicomtech.org/en/vicomtech/team/1359), in the Industry and Advanced Manufacturing department (Donostia / San Sebastián, Spain), since February 2024. My work now focuses on robotics and Extended Reality interfaces for human-robot collaboration. I hold a PhD from the University of Cagliari, Italy (2024), a Master Degree of Data Science (2017) and a Bachelor Degree in Computer Science and Artificial Intelligence (2015), both from the University of Granada, Spain.
 
-**[Download my CV (PDF)](/docs/Eva_Almansa_CV.pdf)** &nbsp;·&nbsp; **[New one-page CV (PDF)](/docs/Eva_Almansa_CV_new.pdf)**
+**[Download my CV (PDF)](/docs/Eva_Almansa_CV.pdf)**
 
 **Profiles**
 

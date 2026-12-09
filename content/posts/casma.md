@@ -2,7 +2,7 @@
 takeaway: "Robots and people working side by side, with robot teaching from video demonstrations."
 title: "CASMA: Humanoid and Cobot for Assembly and Sustainable Remanufacturing"
 date: "2026-10-08"
-cover: "/images/cala_gonone.jpg"
+cover: "/images/arbatax_team.jpg"
 thumbnail: "https://i.ytimg.com/vi/qDGwt5Zvtdo/hqdefault.jpg"
 tags: [Robotics, Human-Robot Collaboration, Industry]
 ---
@@ -13,11 +13,15 @@ I coordinate **CASMA** (Humanoid and Cobot for Assembly and Sustainable Remanufa
 <iframe src="https://www.youtube.com/embed/qDGwt5Zvtdo" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="Proyecto CASMA | Vicomtech"></iframe>
 </div>
 
-## Paper
+## Paper at ESAIM 2026
 
-**Accepted, to appear:** Eva Almansa, Xabier Oregui and Xiao Lin, *A Scalable Human-Centric Framework for Sustainable Remanufacturing: Sim-to-Real Learning from Single-Video Demonstrations*.
+Eva Almansa, Xabier Oregui Biain and Xiao Lin, *A Scalable Human-Centric Framework for Sustainable Remanufacturing: Sim-to-Real Learning from Single-Video Demonstrations*.
 
-It addresses how a humanoid robot can learn manipulation skills from a single video of a human demonstration, using reinforcement learning in simulation, within a digital twin for sustainable remanufacturing.
+Presented at the 4th European Symposium on Artificial Intelligence in Manufacturing (ESAIM 2026), Paris-Saclay, France, September 2026. Proceedings not yet published.
+
+The research introduces the CASMA framework, which enables humanoid robots such as the Unitree G1 to learn complex industrial tasks from a single human demonstration video. Training in a digital twin simulation before real-world deployment can significantly reduce programming time and setup costs. This work was supported by AIM-NET (AI in Manufacturing Network).
+
+Thanks to Vicomtech and Proyecto ROCCA for funding and supporting this research, and to Ignacio Calleja (Natxo) for his guidance in international projects and European networks.
 
 ## Work areas and leads
 

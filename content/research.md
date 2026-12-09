@@ -1,6 +1,6 @@
 ---
 title: "Research"
-cover: "/images/cala_gonone.jpg"
+cover: "/images/montain.jpg"
 ---
 
 Three connected lines: from understanding indoor spaces in 3D, to working with robots through Extended Reality, to teaching them new tasks.
@@ -13,7 +13,7 @@ Three connected lines: from understanding indoor spaces in 3D, to working with r
 <iframe src="https://www.youtube.com/embed/qDGwt5Zvtdo" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="Proyecto CASMA | Vicomtech"></iframe>
 </div>
 
-**Paper (accepted, to appear):** Almansa, E., Oregui, X., Lin, X.: *A Scalable Human-Centric Framework for Sustainable Remanufacturing: Sim-to-Real Learning from Single-Video Demonstrations.*
+**Paper (ESAIM 2026, proceedings to appear):** Almansa, E., Oregui, X., Lin, X.: *A Scalable Human-Centric Framework for Sustainable Remanufacturing: Sim-to-Real Learning from Single-Video Demonstrations.*
 
 [More about CASMA](/post/casma/)
 

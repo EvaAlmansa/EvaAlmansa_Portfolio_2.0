@@ -1,13 +1,13 @@
 ---
 title: "Publications"
-cover: "/images/pan_zuchero.jpg"
+cover: "/images/notebook.jpg"
 ---
 
 (\*) First authors with equal contributions.
 
 ## 2026
 
-- Almansa, E., Oregui, X., Lin, X.: **[A Scalable Human-Centric Framework for Sustainable Remanufacturing: Sim-to-Real Learning from Single-Video Demonstrations](/post/casma/).** Accepted, to appear.
+- Almansa, E., Oregui, X., Lin, X.: **[A Scalable Human-Centric Framework for Sustainable Remanufacturing: Sim-to-Real Learning from Single-Video Demonstrations](/post/casma/).** Presented at the 4th European Symposium on Artificial Intelligence in Manufacturing (ESAIM 2026), Paris-Saclay, France, September 2026. Proceedings not yet published.
 - Almansa, E., Lin, X., Mendizabal-Arrieta, I., García, S.: **[Toward Scalable XR Interfaces for Human-Robot Collaboration with AMRs: Localization and Co-carrying via Synthetic Data](/post/xr-human-robot-collaboration/).** Lecture Notes in Networks and Systems, pp. 337–347. [DOI](https://doi.org/10.1007/978-3-032-04160-9_30)
 
 ## 2024

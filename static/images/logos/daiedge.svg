@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" data-name="Capa 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1470.73 634.07">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #121a37;
+      }
+
+      .cls-2 {
+        fill: #1947ed;
+      }
+
+      .cls-3 {
+        fill: url(#Degradado_sin_nombre_87);
+      }
+
+      .cls-4 {
+        fill: url(#Degradado_sin_nombre_85);
+      }
+
+      .cls-5 {
+        fill: url(#Degradado_sin_nombre_84);
+      }
+    </style>
+    <linearGradient id="Degradado_sin_nombre_85" data-name="Degradado sin nombre 85" x1="230.27" y1="315.8" x2="315.65" y2="463.69" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4a3179"/>
+      <stop offset=".34" stop-color="#3a379c"/>
+      <stop offset="1" stop-color="#1947ed"/>
+    </linearGradient>
+    <linearGradient id="Degradado_sin_nombre_87" data-name="Degradado sin nombre 87" x1="372.06" y1="253.07" x2="522.09" y2="512.95" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4a3179"/>
+      <stop offset=".02" stop-color="#48317c"/>
+      <stop offset=".23" stop-color="#3739a4"/>
+      <stop offset=".44" stop-color="#2a3fc4"/>
+      <stop offset=".64" stop-color="#2043da"/>
+      <stop offset=".83" stop-color="#1a46e8"/>
+      <stop offset="1" stop-color="#1947ed"/>
+    </linearGradient>
+    <linearGradient id="Degradado_sin_nombre_84" data-name="Degradado sin nombre 84" x1="460.59" y1="19.76" x2="460.59" y2="605.53" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1947ed"/>
+      <stop offset=".1" stop-color="#1a46e9"/>
+      <stop offset=".18" stop-color="#1e44df"/>
+      <stop offset=".25" stop-color="#2541ce"/>
+      <stop offset=".32" stop-color="#2f3cb7"/>
+      <stop offset=".38" stop-color="#3c3798"/>
+      <stop offset=".44" stop-color="#4a3179"/>
+      <stop offset=".48" stop-color="#47317e"/>
+      <stop offset=".53" stop-color="#41348d"/>
+      <stop offset=".58" stop-color="#3639a6"/>
+      <stop offset=".64" stop-color="#2840c8"/>
+      <stop offset=".69" stop-color="#1947ed"/>
+      <stop offset=".73" stop-color="#1638b2"/>
+      <stop offset=".8" stop-color="#13225a"/>
+      <stop offset=".84" stop-color="#121a37"/>
+      <stop offset="1" stop-color="#121a37"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <path class="cls-4" d="m317.9,281.4v180.99h-28.05v-22.2c-9.27,15.12-24.88,23.42-45.61,23.42-37.32,0-62.2-27.08-62.2-66.59s25.12-65.62,61.71-65.62c20.98,0,36.59,8.54,46.1,23.66v-73.67h28.05Zm-28.05,116.6c0-25.12-16.34-42.69-39.76-42.69s-39.76,17.81-40,42.69c.24,24.64,16.34,42.2,40,42.2s39.76-17.56,39.76-42.2Z"/>
+    <path class="cls-3" d="m539,404.55h-129.22l-24.53,57.84h-45.03l113.12-256.25h44.3l112.02,256.25h-46.12l-24.53-57.84Zm-16.47-38.44l-48.32-113.85-48.32,113.85h96.64Z"/>
+    <path class="cls-2" d="m686.88,206.14v256.25h-43.2V206.14h43.2Z"/>
+    <path class="cls-1" d="m872.24,283.03v27.16h-97.88v48.43h87.63v27.16h-87.63v49.45h100.95v27.16h-131.19v-179.36h128.11Z"/>
+    <path class="cls-1" d="m1078.51,372.71c0,51.76-39.2,89.68-93.52,89.68h-72.77v-179.36h73.54c53.81,0,92.75,37.66,92.75,89.68Zm-30.49.26c0-36.64-27.42-62.77-62.78-62.77h-42.79v125.04h44.07c34.85,0,61.49-25.88,61.49-62.26Z"/>
+    <path class="cls-1" d="m1226.36,374.25h26.39v66.11c-18.19,13.84-45.09,23.32-69.69,23.32-53.04,0-94.29-39.72-94.29-90.96s41.77-90.45,96.09-90.45c25.62,0,51.24,9.74,68.92,25.11l-17.17,22.29c-13.83-12.81-33.05-20.5-51.76-20.5-36.64,0-65.34,27.93-65.34,63.54s28.95,63.8,65.59,63.8c13.32,0,28.44-4.61,41.25-12.3v-49.96Z"/>
+    <path class="cls-1" d="m1423.66,283.03v27.16h-97.88v48.43h87.63v27.16h-87.63v49.45h100.95v27.16h-131.19v-179.36h128.11Z"/>
+  </g>
+  <path class="cls-5" d="m208.75,569.7l-121.71-257.74,208.13-67.61c4.45-1.44,8.13-4.64,10.17-8.85,2.05-4.21,2.3-9.07.69-13.46l-21.24-58.04c25.33-6.32,45.41-25.83,52.58-50.81l349.53,65.94v-33.86l-348.1-66.64c-6.67-33.56-36.27-58.86-71.79-58.86-40.43,0-73.21,32.78-73.21,73.21,0,33.84,22.97,62.31,54.16,70.69l19.55,53.43-209.75,68.14c-4.71,1.53-8.53,5.01-10.5,9.56-1.96,4.54-1.88,9.72.24,14.19l135.38,286.68c2.87,6.08,8.98,9.88,15.58,9.88.68,0,1.37-.04,2.07-.12l674.78-81.31v-34.53l-666.56,80.14Z"/>
+</svg>

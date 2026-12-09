@@ -1,7 +1,7 @@
 ---
 title: "Eva Almansa"
 subtitle: "Robotics Researcher · Embodied AI · XR Human-Robot Interaction · 3D Perception"
-cover: "/images/montain&me2.jpg"
+cover: "/images/montain.jpg"
 research:
   - title: "Teaching robots"
     summary: "Robots and people working side by side: robot teaching from video demonstrations."

@@ -23,6 +23,8 @@ A project of the [ARISE](https://arise-middleware.eu/) 2nd Open Call (human-robo
 
 A collaboration between IDEKO, CEIT, Mondragon Unibertsitatea and Vicomtech, funded by the Basque Government's Elkartek programme. It aims to lay solid methodological and scientific foundations to model, characterise and simulate industrial vision systems and their components, reducing trial and error, costs and uncertainty. **Status:** ongoing.
 
+[Project update on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7450527471441092608/)
+
 ---
 
 ### dAIEdge

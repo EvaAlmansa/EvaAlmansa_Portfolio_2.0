@@ -59,6 +59,7 @@ I lead Embodied AI projects that bridge high-fidelity simulation (NVIDIA Isaac S
 - **Embodied AI and robotics:** leading research on sim-to-real robot path planning, with humanoids, AMRs and robotic arms in industrial manufacturing.
 - **Training pipelines:** designing pipelines in NVIDIA Isaac Sim with imitation learning and reinforcement learning, for robust autonomous control in real-world scenarios.
 - **Synthetic data and deployment:** from generating synthetic data to deploying models under real-world constraints such as latency and reliability.
+- **European proposals:** since 2024, coordinating and participating in several European project proposals.
 - **XR and human-robot interaction:** developing XR and visualization tools to interact with robots ([project demo](https://youtu.be/DXQIelGZDP8)).
 
 **Projects**

@@ -54,7 +54,22 @@ I am a Researcher at [Vicomtech](https://www.vicomtech.org/en/vicomtech/team/135
 
 **Researcher** at [Vicomtech](https://www.vicomtech.org/), Industry and Advanced Manufacturing department (Donostia / San Sebastián, Spain).
 
-**Article**
+I lead Embodied AI projects that bridge high-fidelity simulation (NVIDIA Isaac Sim) with real-world robot control.
+
+- **Embodied AI and robotics:** leading research on sim-to-real robot path planning, with humanoids, AMRs and robotic arms in industrial manufacturing.
+- **Training pipelines:** designing pipelines in NVIDIA Isaac Sim with imitation learning and reinforcement learning, for robust autonomous control in real-world scenarios.
+- **Synthetic data and deployment:** from generating synthetic data to deploying models under real-world constraints such as latency and reliability.
+- **XR and human-robot interaction:** developing XR and visualization tools to interact with robots ([project demo](https://youtu.be/DXQIelGZDP8)).
+
+**Projects**
+
+- [CASMA](/post/casma/) (2026): coordinator; I also led robot teaching from video demonstrations.
+- CoMeasure3D (ARISE, 2026-2027): scientific coordinator.
+- [dAIEdge](https://daiedge.eu/) (2023-2026): core researcher, focused on synthetic data generation and edge-optimized intelligence.
+
+**Articles**
+
+Almansa, E., Oregui Biain, X., and Lin, X.: **A Scalable Human-Centric Framework for Sustainable Remanufacturing: Sim-to-Real Learning from Single-Video Demonstrations.** 4th European Symposium on Artificial Intelligence in Manufacturing (ESAIM 2026). Accepted, proceedings not yet published.
 
 Almansa, E., Lin, X., Mendizabal-Arrieta, I., and García, S.: **Toward Scalable XR Interfaces for Human-Robot Collaboration with AMRs: Localization and Co-carrying via Synthetic Data.** Distributed Computing and Artificial Intelligence, 22nd International Conference, Lecture Notes in Networks and Systems, 2026, pp. 337–347. DOI: <https://doi.org/10.1007/978-3-032-04160-9_30>
 

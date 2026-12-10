@@ -30,8 +30,10 @@ research:
 
 I'm a researcher at [Vicomtech](https://www.vicomtech.org/en/vicomtech/team/1359) working on robots for industrial manufacturing: sim-to-real learning with NVIDIA Isaac Sim, and XR interfaces for human-robot collaboration. My PhD on 3D reconstruction of indoor environments (Marie Skłodowska-Curie fellow, University of Cagliari, 2024) gives me the perception side of the problem.
 
-**dAIEdge: Gesture-Based XR Interfaces for Remote Human–Robot Interaction**
+**CASMA: Humanoid and Cobot for Assembly and Sustainable Remanufacturing**
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-<iframe src="https://www.youtube.com/embed/DXQIelGZDP8" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="dAIEdge: Gesture-Based XR Interfaces for Remote Human–Robot Interaction"></iframe>
+<iframe src="https://www.youtube.com/embed/qDGwt5Zvtdo" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="CASMA: Humanoid and Cobot for Assembly and Sustainable Remanufacturing"></iframe>
 </div>
+
+Robots and people working side by side to take products apart for remanufacturing. I coordinated the project and led robot teaching from video demonstrations. [Read more](/post/casma/)

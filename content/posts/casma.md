@@ -25,7 +25,7 @@ I coordinated **CASMA** (Humanoid and Cobot for Assembly and Sustainable Remanuf
 <img src="/images/casma_slides/07.jpg" alt="CASMA presentation, slide 7" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
 <div style="flex: 0 0 100%; position: relative; align-self: flex-start; scroll-snap-align: start;"><img src="/images/casma_slides/08.jpg" alt="CASMA presentation, slide 8" loading="lazy" style="width: 100%; margin: 0; display: block;"><video src="/images/casma_slides/media1.mp4" muted loop playsinline controls preload="none" style="position: absolute; left: 34.26%; top: 26.85%; width: 31.48%; height: 31.48%; object-fit: cover; margin: 0;"></video><video src="/images/casma_slides/media2.mp4" muted loop playsinline controls preload="none" style="position: absolute; left: 36.81%; top: 63.52%; width: 26.39%; height: 35.19%; object-fit: cover; margin: 0;"></video><video src="/images/casma_slides/media3.mp4" muted loop playsinline controls preload="none" style="position: absolute; left: 71.15%; top: 26.57%; width: 22.19%; height: 22.22%; object-fit: cover; margin: 0;"></video></div>
 <img src="/images/casma_slides/09.jpg" alt="CASMA presentation, slide 9" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
-<div style="flex: 0 0 100%; position: relative; align-self: flex-start; scroll-snap-align: start;"><img src="/images/casma_slides/10.jpg" alt="CASMA presentation, slide 10" loading="lazy" style="width: 100%; margin: 0; display: block;"><video src="/images/casma_slides/media4.mp4" muted loop playsinline controls preload="none" style="position: absolute; left: 6.82%; top: 66.94%; width: 29.17%; height: 29.17%; object-fit: cover; margin: 0;"></video><video src="/images/casma_slides/media5.mp4" muted loop playsinline controls preload="none" style="position: absolute; left: 65.05%; top: 20.09%; width: 27.4%; height: 27.41%; object-fit: cover; margin: 0;"></video><video src="/images/casma_slides/media6.mp4" muted loop playsinline controls preload="none" style="position: absolute; left: 64.32%; top: 66.94%; width: 29.17%; height: 29.17%; object-fit: cover; margin: 0;"></video><video src="/images/casma_slides/media7.mp4" muted loop playsinline controls preload="none" style="position: absolute; left: 36.61%; top: 68.06%; width: 27.08%; height: 27.04%; object-fit: cover; margin: 0;"></video></div>
+<div id="casma-demo" style="flex: 0 0 100%; position: relative; align-self: flex-start; scroll-snap-align: start; cursor: pointer;"><img id="casma-step" src="/images/casma_slides/step-00.jpg" alt="CASMA presentation, live demo, shown step by step" style="width: 100%; margin: 0; display: block;"><video data-steps="4-4" src="/images/casma_slides/media4.mp4" muted loop playsinline preload="none" style="position: absolute; left: 6.82%; top: 66.94%; width: 29.17%; height: 29.17%; margin: 0; display: none; object-fit: cover;"></video><video data-steps="7-7" src="/images/casma_slides/media5.mp4" muted loop playsinline preload="none" style="position: absolute; left: 65.05%; top: 20.09%; width: 27.40%; height: 27.41%; margin: 0; display: none; object-fit: cover;"></video><video data-steps="11-11" src="/images/casma_slides/media6.mp4" muted loop playsinline preload="none" style="position: absolute; left: 64.32%; top: 66.94%; width: 29.17%; height: 29.17%; margin: 0; display: none; object-fit: cover;"></video><video data-steps="14-14" src="/images/casma_slides/media7.mp4" muted loop playsinline preload="none" style="position: absolute; left: 36.61%; top: 68.06%; width: 27.08%; height: 27.04%; margin: 0; display: none; object-fit: cover;"></video><img data-steps="4-4" src="/images/casma_slides/label-19.png" alt="" style="position: absolute; left: 7.40%; top: 67.78%; width: 13.86%; height: 3.43%; margin: 0; display: none;"><img data-steps="11-11" src="/images/casma_slides/label-22.png" alt="" style="position: absolute; left: 64.90%; top: 67.78%; width: 12.07%; height: 3.43%; margin: 0; display: none;"><img data-steps="11-11" src="/images/casma_slides/label-23.png" alt="" style="position: absolute; left: 92.32%; top: 92.87%; width: 1.02%; height: 2.69%; margin: 0; display: none;"><img data-steps="14-14" src="/images/casma_slides/label-25.png" alt="" style="position: absolute; left: 37.19%; top: 68.89%; width: 14.39%; height: 3.43%; margin: 0; display: none;"></div>
 <img src="/images/casma_slides/11.jpg" alt="CASMA presentation, slide 11" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
 <img src="/images/casma_slides/12.jpg" alt="CASMA presentation, slide 12" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
 <div style="flex: 0 0 100%; position: relative; align-self: flex-start; scroll-snap-align: start;"><img src="/images/casma_slides/13.jpg" alt="CASMA presentation, slide 13" loading="lazy" style="width: 100%; margin: 0; display: block;"><video src="/images/casma_slides/media10.mp4" muted loop playsinline controls preload="none" style="position: absolute; left: 49.95%; top: 24.17%; width: 42.81%; height: 42.78%; object-fit: cover; margin: 0;"></video></div>
@@ -39,10 +39,32 @@ I coordinated **CASMA** (Humanoid and Cobot for Assembly and Sustainable Remanuf
 </p>
 <script>
 const casma = document.getElementById('casma-slides');
-function casmaSlide(step) { casma.scrollBy({left: step * casma.clientWidth, behavior: 'smooth'}); }
-casma.addEventListener('scroll', () => {
-  document.getElementById('casma-count').textContent = (Math.round(casma.scrollLeft / casma.clientWidth) + 1) + ' / 15';
-});
+const demo = document.getElementById('casma-demo');
+const STEPS = 15, DEMO = Array.from(casma.children).indexOf(demo);
+let demoStep = 0;
+const casmaPos = () => Math.round(casma.scrollLeft / casma.clientWidth);
+function casmaLabel() {
+  const i = casmaPos();
+  document.getElementById('casma-count').textContent =
+    (i + 1) + ' / ' + casma.children.length + (i === DEMO ? ' (step ' + demoStep + ' / ' + STEPS + ')' : '');
+}
+function casmaShow(k) {
+  demoStep = k;
+  document.getElementById('casma-step').src =
+    document.getElementById('casma-step').src.replace(/step-\d+/, 'step-' + String(k).padStart(2, '0'));
+  demo.querySelectorAll('[data-steps]').forEach(el => {
+    const [from, to] = el.dataset.steps.split('-').map(Number);
+    el.style.display = k >= from && k <= to ? 'block' : 'none';
+  });
+  casmaLabel();
+}
+function casmaSlide(dir) {
+  const next = demoStep + dir;
+  if (casmaPos() === DEMO && next >= 0 && next <= STEPS) casmaShow(next);
+  else casma.scrollBy({left: dir * casma.clientWidth, behavior: 'smooth'});
+}
+demo.addEventListener('click', () => casmaSlide(1));
+casma.addEventListener('scroll', casmaLabel);
 const casmaVideos = new IntersectionObserver(entries => entries.forEach(e => {
   e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause();
 }), {threshold: 0.5});

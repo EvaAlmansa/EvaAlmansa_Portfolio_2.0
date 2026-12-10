@@ -23,12 +23,12 @@ I coordinated **CASMA** (Humanoid and Cobot for Assembly and Sustainable Remanuf
 <img src="/images/casma_slides/05.jpg" alt="CASMA presentation, slide 5" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
 <img src="/images/casma_slides/06.jpg" alt="CASMA presentation, slide 6" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
 <img src="/images/casma_slides/07.jpg" alt="CASMA presentation, slide 7" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
-<img src="/images/casma_slides/08.jpg" alt="CASMA presentation, slide 8" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
+<div style="flex: 0 0 100%; position: relative; align-self: flex-start; scroll-snap-align: start;"><img src="/images/casma_slides/08.jpg" alt="CASMA presentation, slide 8" loading="lazy" style="width: 100%; margin: 0; display: block;"><video src="/images/casma_slides/media1.mp4" muted loop playsinline controls preload="none" style="position: absolute; left: 34.26%; top: 26.85%; width: 31.48%; height: 31.48%; object-fit: cover; margin: 0;"></video><video src="/images/casma_slides/media2.mp4" muted loop playsinline controls preload="none" style="position: absolute; left: 36.81%; top: 63.52%; width: 26.39%; height: 35.19%; object-fit: cover; margin: 0;"></video><video src="/images/casma_slides/media3.mp4" muted loop playsinline controls preload="none" style="position: absolute; left: 71.15%; top: 26.57%; width: 22.19%; height: 22.22%; object-fit: cover; margin: 0;"></video></div>
 <img src="/images/casma_slides/09.jpg" alt="CASMA presentation, slide 9" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
-<img src="/images/casma_slides/10.jpg" alt="CASMA presentation, slide 10" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
+<div style="flex: 0 0 100%; position: relative; align-self: flex-start; scroll-snap-align: start;"><img src="/images/casma_slides/10.jpg" alt="CASMA presentation, slide 10" loading="lazy" style="width: 100%; margin: 0; display: block;"><video src="/images/casma_slides/media4.mp4" muted loop playsinline controls preload="none" style="position: absolute; left: 6.82%; top: 66.94%; width: 29.17%; height: 29.17%; object-fit: cover; margin: 0;"></video><video src="/images/casma_slides/media5.mp4" muted loop playsinline controls preload="none" style="position: absolute; left: 65.05%; top: 20.09%; width: 27.4%; height: 27.41%; object-fit: cover; margin: 0;"></video><video src="/images/casma_slides/media6.mp4" muted loop playsinline controls preload="none" style="position: absolute; left: 64.32%; top: 66.94%; width: 29.17%; height: 29.17%; object-fit: cover; margin: 0;"></video><video src="/images/casma_slides/media7.mp4" muted loop playsinline controls preload="none" style="position: absolute; left: 36.61%; top: 68.06%; width: 27.08%; height: 27.04%; object-fit: cover; margin: 0;"></video></div>
 <img src="/images/casma_slides/11.jpg" alt="CASMA presentation, slide 11" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
 <img src="/images/casma_slides/12.jpg" alt="CASMA presentation, slide 12" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
-<img src="/images/casma_slides/13.jpg" alt="CASMA presentation, slide 13" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
+<div style="flex: 0 0 100%; position: relative; align-self: flex-start; scroll-snap-align: start;"><img src="/images/casma_slides/13.jpg" alt="CASMA presentation, slide 13" loading="lazy" style="width: 100%; margin: 0; display: block;"><video src="/images/casma_slides/media10.mp4" muted loop playsinline controls preload="none" style="position: absolute; left: 49.95%; top: 24.17%; width: 42.81%; height: 42.78%; object-fit: cover; margin: 0;"></video></div>
 <img src="/images/casma_slides/14.jpg" alt="CASMA presentation, slide 14" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
 <img src="/images/casma_slides/15.jpg" alt="CASMA presentation, slide 15" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
 </div>
@@ -43,6 +43,10 @@ function casmaSlide(step) { casma.scrollBy({left: step * casma.clientWidth, beha
 casma.addEventListener('scroll', () => {
   document.getElementById('casma-count').textContent = (Math.round(casma.scrollLeft / casma.clientWidth) + 1) + ' / 15';
 });
+const casmaVideos = new IntersectionObserver(entries => entries.forEach(e => {
+  e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause();
+}), {threshold: 0.5});
+casma.querySelectorAll('video').forEach(v => casmaVideos.observe(v));
 </script>
 
 ## Paper at ESAIM 2026

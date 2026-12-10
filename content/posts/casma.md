@@ -13,6 +13,38 @@ I coordinated **CASMA** (Humanoid and Cobot for Assembly and Sustainable Remanuf
 <iframe src="https://www.youtube.com/embed/qDGwt5Zvtdo" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="Proyecto CASMA | Vicomtech"></iframe>
 </div>
 
+## Presentation
+
+<div id="casma-slides" style="display: flex; overflow-x: auto; scroll-snap-type: x mandatory; border: 1px solid #ddd;">
+<img src="/images/casma_slides/01.jpg" alt="CASMA presentation, slide 1" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
+<img src="/images/casma_slides/02.jpg" alt="CASMA presentation, slide 2" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
+<img src="/images/casma_slides/03.jpg" alt="CASMA presentation, slide 3" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
+<img src="/images/casma_slides/04.jpg" alt="CASMA presentation, slide 4" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
+<img src="/images/casma_slides/05.jpg" alt="CASMA presentation, slide 5" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
+<img src="/images/casma_slides/06.jpg" alt="CASMA presentation, slide 6" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
+<img src="/images/casma_slides/07.jpg" alt="CASMA presentation, slide 7" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
+<img src="/images/casma_slides/08.jpg" alt="CASMA presentation, slide 8" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
+<img src="/images/casma_slides/09.jpg" alt="CASMA presentation, slide 9" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
+<img src="/images/casma_slides/10.jpg" alt="CASMA presentation, slide 10" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
+<img src="/images/casma_slides/11.jpg" alt="CASMA presentation, slide 11" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
+<img src="/images/casma_slides/12.jpg" alt="CASMA presentation, slide 12" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
+<img src="/images/casma_slides/13.jpg" alt="CASMA presentation, slide 13" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
+<img src="/images/casma_slides/14.jpg" alt="CASMA presentation, slide 14" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
+<img src="/images/casma_slides/15.jpg" alt="CASMA presentation, slide 15" loading="lazy" style="flex: 0 0 100%; width: 100%; margin: 0; scroll-snap-align: start;">
+</div>
+<p style="text-align: center;">
+<button type="button" onclick="casmaSlide(-1)">&#8592; Previous</button>
+<span id="casma-count" style="margin: 0 1em;">1 / 15</span>
+<button type="button" onclick="casmaSlide(1)">Next &#8594;</button>
+</p>
+<script>
+const casma = document.getElementById('casma-slides');
+function casmaSlide(step) { casma.scrollBy({left: step * casma.clientWidth, behavior: 'smooth'}); }
+casma.addEventListener('scroll', () => {
+  document.getElementById('casma-count').textContent = (Math.round(casma.scrollLeft / casma.clientWidth) + 1) + ' / 15';
+});
+</script>
+
 ## Paper at ESAIM 2026
 
 Eva Almansa, Xabier Oregui Biain and Xiao Lin, *A Scalable Human-Centric Framework for Sustainable Remanufacturing: Sim-to-Real Learning from Single-Video Demonstrations*.

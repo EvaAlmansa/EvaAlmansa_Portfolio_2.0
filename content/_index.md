@@ -6,7 +6,7 @@ stats:
   - number: "9"
     label: "peer-reviewed papers (one accepted, not yet published)"
   - number: "2"
-    label: "projects coordinated: CASMA and CoMeasure3D"
+    label: "projects coordinated: CASMA and CoMeasure3D (ongoing)"
   - number: "3"
     label: "EU-funded projects: EVOCATION, dAIEdge, CoMeasure3D"
   - number: "MSCA"

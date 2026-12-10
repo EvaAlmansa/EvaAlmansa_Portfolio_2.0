@@ -9,7 +9,7 @@ cover: "/images/arbatax_team.jpg"
 
 <div style="display:flex; gap:1.5rem; align-items:center; margin:.5rem 0 1rem;"><img src="/images/logos/arise.png" alt="arise logo" style="height:56px; width:auto; margin:0;"></div>
 
-**Period:** 2026 - 2027   
+**Period:** 2026 - 2027 (ongoing)   
 A project of the [ARISE](https://arise-middleware.eu/) 2nd Open Call (human-robot interaction for industry), with Metrología Sariki. It targets long setup times in high-precision manufacturing with a flexible metrology cell, where a fixed high-precision robotic arm works with a TIAGo mobile robot. With shared autonomy, the system scans on its own and the operator can step in through teleoperation (SpaceMouse or XR) to inspect hidden areas.   
 **My role:** scientific coordinator.
 

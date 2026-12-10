@@ -65,7 +65,7 @@ I lead Embodied AI projects that bridge high-fidelity simulation (NVIDIA Isaac S
 **Projects**
 
 - [CASMA](/post/casma/) (2026): coordinator; I also led robot teaching from video demonstrations.
-- CoMeasure3D (ARISE, 2026-2027): scientific coordinator.
+- CoMeasure3D (ARISE, 2026-2027, ongoing): scientific coordinator.
 - [dAIEdge](https://daiedge.eu/) (2023-2026): core researcher, focused on synthetic data generation and edge-optimized intelligence.
 
 **Articles**

@@ -2,6 +2,15 @@
 title: "Eva Almansa"
 subtitle: "Robotics Researcher · Embodied AI · XR Human-Robot Interaction · 3D Perception"
 cover: "/images/montain.jpg"
+stats:
+  - number: "9"
+    label: "peer-reviewed papers (one accepted, not yet published)"
+  - number: "2"
+    label: "projects coordinated: CASMA and CoMeasure3D"
+  - number: "3"
+    label: "EU-funded projects: EVOCATION, dAIEdge, CoMeasure3D"
+  - number: "MSCA"
+    label: "Marie Skłodowska-Curie Fellow"
 research:
   - title: "Teaching robots"
     summary: "Robots and people working side by side: robot teaching from video demonstrations."

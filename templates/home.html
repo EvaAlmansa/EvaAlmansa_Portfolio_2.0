@@ -7,6 +7,12 @@
 {% endblock %}
 {% block main %}
 <article class="cf ph3 ph5-l pv3 pv4-l f4 tc-l center measure-wide lh-copy mid-gray">{{ page.body|safe }}</article>
+<div class="flex flex-wrap justify-center ph3 mw8 center tc">
+  {% for s in page.stats %}<div class="w-50 w-25-ns pa3">
+    <div class="f2 fw6" style="color: #12308f;">{{ s.number }}</div>
+    <div class="f6 mid-gray lh-copy">{{ s.label }}</div>
+  </div>{% endfor %}
+</div>
 <div class="pa3 pa4-ns w-100 w-70-ns center">
   <h1 class="flex-none">Research</h1>
   <section class="w-100 mw8">

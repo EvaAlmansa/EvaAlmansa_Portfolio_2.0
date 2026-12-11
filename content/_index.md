@@ -28,7 +28,7 @@ research:
 
 <img src="/images/eva_almansa_about.jpg" alt="Eva Almansa" width="240" class="br-100" style="aspect-ratio: 1; object-fit: cover; object-position: 50% 30%;">
 
-I'm a researcher at [Vicomtech](https://www.vicomtech.org/en/vicomtech/team/1359) specializing in human-robot collaboration and interaction for industrial manufacturing: sim-to-real learning with NVIDIA Isaac Sim, and XR interfaces. In the European project dAIEdge, I developed a [human-robot co-carrying method](/research/#2-carry-together-with-a-robot), where a person and a mobile robot carry an object together. My PhD on 3D reconstruction of indoor environments (Marie Skłodowska-Curie fellow, University of Cagliari, 2024) gives me the perception side of the problem.
+I'm a researcher at [Vicomtech](https://www.vicomtech.org/en/vicomtech/team/1359) specializing in human-robot collaboration and interaction for industrial manufacturing: sim-to-real learning with NVIDIA Isaac Sim, and XR interfaces. In the European project dAIEdge, I developed a [human-robot co-carrying method](/research/#2-carry-together-with-a-robot), where a person and a mobile robot carry an object together. My PhD on 3D reconstruction of indoor environments (Marie Skłodowska-Curie fellow, University of Cagliari, 2024) gives me the perception side of the problem. Since 2024, I have also taken part in preparing European project proposals, coordinating the writing of one and contributing my expertise to others.
 
 **CASMA: Humanoid and Cobot for Assembly and Sustainable Remanufacturing**
 

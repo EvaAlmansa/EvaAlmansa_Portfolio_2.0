@@ -7,11 +7,14 @@
 {% endblock %}
 {% block main %}
 <article class="cf ph3 ph5-l pv3 pv4-l f4 tc-l center measure-wide lh-copy mid-gray">{{ page.body|safe }}</article>
-<div class="flex flex-wrap justify-center ph3 mw8 center tc">
-  {% for s in page.stats %}<div class="w-50 w-25-ns pa3">
-    <div class="f2 fw6" style="color: #12308f;">{{ s.number }}</div>
-    <div class="f6 mid-gray lh-copy">{{ s.label }}</div>
-  </div>{% endfor %}
+<div class="ph3 mw8 center mv3">
+  <div class="flex flex-wrap tc br3 shadow-3 overflow-hidden" style="background: #12308f; border-bottom: 6px solid #d6197a;">
+    {% for s in page.stats %}<div class="w-50 w-25-l pv4 ph3">
+      <div class="f1 fw8 white lh-solid">{{ s.number }}</div>
+      <div class="mv2 center" style="width: 2.5rem; height: 3px; background: #ff4fa3;"></div>
+      <div class="f6 white lh-copy">{{ s.label }}</div>
+    </div>{% endfor %}
+  </div>
 </div>
 <div class="pa3 pa4-ns w-100 w-70-ns center">
   <h1 class="flex-none">Research</h1>

@@ -1,6 +1,6 @@
 # Site-wide settings. Edit and reload the preview.
 title: Eva Almansa                # shown in the menu bar and footer
-description: Robotics Researcher · Embodied AI · XR Human-Robot Interaction · 3D Perception
+description: Robotics Researcher · Embodied AI · Human-Robot Collaboration & Interaction · XR · 3D Perception
 site_url: https://evaalmansa.github.io   # scheme + host only; the repo sub-path is added at build time
 author: Eva Almansa
 

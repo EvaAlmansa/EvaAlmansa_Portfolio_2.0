@@ -19,7 +19,7 @@ A project of the [ARISE](https://arise-middleware.eu/) 2nd Open Call (human-robo
 
 <div style="display:flex; gap:1.5rem; align-items:center; margin:.5rem 0 1rem;"><img src="/images/logos/casma.png" alt="CASMA logo" style="height:90px; width:auto; margin:0;"></div>
 
-**Period:** 2026   
+**Period:** late 2025 - October 2026 (one year, ending with the demonstrator)   
 Internal Multi-Area project funded by Vicomtech, with support from [Proyecto ROCCA](https://proyecto-rocca.es/).   
 **My role:** coordinator, and lead of robot teaching from video demonstrations.   
 [More about CASMA](/post/casma/)

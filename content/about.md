@@ -70,17 +70,7 @@ I lead Embodied AI projects that bridge high-fidelity simulation (NVIDIA Isaac S
 - **European proposals:** since 2024, coordinated the writing of one European project proposal and contributed my expertise to others.
 - **XR and human-robot interaction:** developing XR and visualization tools to interact with robots ([project demo](https://youtu.be/DXQIelGZDP8)).
 
-**Projects**
-
-- [CASMA](/post/casma/) (2025-2026): coordinator; I also led robot teaching from video demonstrations.
-- CoMeasure3D (ARISE, 2026-2027, ongoing): scientific coordinator.
-- [dAIEdge](https://daiedge.eu/) (2023-2026): core researcher, focused on synthetic data generation and edge-optimized intelligence. I developed a human-robot co-carrying method, with a model trained in simulation.
-
-**Articles**
-
-Almansa, E., Oregui Biain, X., and Lin, X.: **A Scalable Human-Centric Framework for Sustainable Remanufacturing: Sim-to-Real Learning from Single-Video Demonstrations.** 4th European Symposium on Artificial Intelligence in Manufacturing (ESAIM 2026). Accepted, proceedings not yet published.
-
-Almansa, E., Lin, X., Mendizabal-Arrieta, I., and García, S.: **Toward Scalable XR Interfaces for Human-Robot Collaboration with AMRs: Localization and Co-carrying via Synthetic Data.** Distributed Computing and Artificial Intelligence, 22nd International Conference, Lecture Notes in Networks and Systems, 2026, pp. 337–347. DOI: <https://doi.org/10.1007/978-3-032-04160-9_30>
+**Roles:** coordinator of CASMA (2025-2026) and CoMeasure3D (2026-2027, ongoing), and core researcher in dAIEdge (2023-2026), where I developed a human-robot co-carrying method. See [Projects](/projects/) and [Publications](/publications/) for details.
 
 ---
 
@@ -94,17 +84,7 @@ Almansa, E., Lin, X., Mendizabal-Arrieta, I., and García, S.: **Toward Scalable
 - and did my PhD work at the [University of Cagliari](https://www.unica.it/unica/en/homepage.page) (UniCa), associate partner of the project.
 - My research supervisors within EVOCATION and at CRS4 were Dr. Enrico Gobbetti, director of Visual and Data-intensive Computing at CRS4, and Giovanni Pintore, senior research engineer in the same group, while my academic supervisor was Prof. Riccardo Scateni, professor of Computer Science at UniCa.
 
-**Articles**
-
-(\*) First authors with equal contributions.
-
-Pintore, G.\*, Almansa, E.\*, Sanchez, A., Vassena, G., and Gobbetti, E.: **Deep Panoramic Depth Prediction and Completion for Indoor Scenes.** Computational Visual Media 10(5), 903–922 (2024). DOI: <https://doi.org/10.1007/s41095-023-0358-0>
-
-Pintore, G., Agus, M., Almansa, E., Gobbetti, E.: **Instant Automatic Emptying of Panoramic Indoor Scenes.** IEEE Transactions on Visualization and Computer Graphics, November 2022. Proc. ISMAR. [Journal Article] DOI: <https://doi.org/10.1109/TVCG.2022.3202999>
-
-Pintore, G., Almansa, E., Agus, M., Gobbetti, E.: **Deep3DLayout: 3D reconstruction of an indoor layout from a spherical panoramic image.** ACM TOG 40(6), 250:1–250:12 (2021). [Journal Article] DOI: <https://doi.org/10.1145/3478513.3480480>
-
-Pintore, G., Agus, M., Almansa, E., Schneider, J., Gobbetti, E.: **SliceNet: deep dense depth estimation from a single indoor panorama using a slice-based representation.** In Proc. IEEE CVPR 2021. DOI: <https://doi.org/10.1109/CVPR46437.2021.01137>
+**Articles:** four papers (CVPR 2021, ACM TOG 2021, IEEE TVCG 2022, Computational Visual Media 2024), listed in [Publications](/publications/).
 
 **Project**
 

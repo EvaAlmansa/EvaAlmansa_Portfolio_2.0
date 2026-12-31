@@ -17,12 +17,6 @@ Three connected lines: from understanding indoor spaces in 3D, to working with r
 
 [More about CASMA](/post/casma/)
 
-**Training:**
-
-- Humanoid Robot Reinforcement Learning Bootcamp, The Construct, June 2026 ([certificate verification](https://app.theconstruct.ai/verify/RIA1EC041A016B4/))
-- Generative AI with Diffusion Models, NVIDIA, August 2025 ([certificate](https://learn.nvidia.com/certificates?id=0hpCtNiwTBOB-YY5qw_zdQ))
-- NVIDIA Isaac for Accelerated Robotics, NVIDIA, June 2025 ([certificate](https://learn.nvidia.com/certificates?id=W3Ph3L0zRNSmRxw334Gseg))
-
 ---
 
 ## Working with robots through XR
